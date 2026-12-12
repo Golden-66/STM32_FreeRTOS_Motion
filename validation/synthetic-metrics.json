@@ -1,0 +1,49 @@
+{
+  "source": "synthetic",
+  "validation_windows": 240,
+  "float_accuracy": 0.9958333333333333,
+  "quantized_accuracy": 0.9958333333333333,
+  "confusion_rows": [
+    "idle",
+    "left",
+    "right",
+    "shake"
+  ],
+  "confusion_columns": [
+    "idle",
+    "left",
+    "right",
+    "shake",
+    "unknown"
+  ],
+  "confusion": [
+    [
+      60,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      60,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      60,
+      0
+    ]
+  ]
+}
